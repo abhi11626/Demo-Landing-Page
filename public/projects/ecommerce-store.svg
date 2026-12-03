@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="0" x2="1300" y2="920" gradientUnits="userSpaceOnUse"><stop stop-color="#D9E7D1"/><stop offset="1" stop-color="#EEE7D7"/></linearGradient>
+    <linearGradient id="item" x1="240" y1="255" x2="625" y2="650" gradientUnits="userSpaceOnUse"><stop stop-color="#F0B577"/><stop offset="1" stop-color="#D36D4D"/></linearGradient>
+    <filter id="shadow" x="125" y="115" width="1190" height="740" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feDropShadow dx="0" dy="24" stdDeviation="30" flood-color="#28372E" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="1440" height="920" fill="url(#bg)"/>
+  <circle cx="1250" cy="125" r="205" fill="#F7F1E7" fill-opacity=".72"/>
+  <g filter="url(#shadow)">
+    <rect x="150" y="145" width="1140" height="630" rx="22" fill="#FCFBF8"/>
+    <rect x="150" y="145" width="1140" height="54" rx="22" fill="#FBFAF7"/>
+    <path d="M150 177a32 32 0 0 1 32-32h1076a32 32 0 0 1 32 32v22H150v-22Z" fill="#FBFAF7"/>
+    <circle cx="181" cy="172" r="5" fill="#E77968"/><circle cx="199" cy="172" r="5" fill="#E9B454"/><circle cx="217" cy="172" r="5" fill="#73B886"/>
+    <rect x="265" y="162" width="270" height="20" rx="10" fill="#F0EFE9"/>
+    <path d="M202 243h148" stroke="#1D342C" stroke-width="20" stroke-linecap="round"/>
+    <path d="M382 246h54m48 0h80m45 0h45m42 0h57" stroke="#889087" stroke-width="10" stroke-linecap="round"/>
+    <rect x="196" y="300" width="496" height="420" rx="14" fill="url(#item)"/>
+    <rect x="196" y="300" width="496" height="420" rx="14" fill="#B5693F" fill-opacity=".12"/>
+    <ellipse cx="444" cy="628" rx="128" ry="22" fill="#673F2C" fill-opacity=".2"/>
+    <path d="M346 395c0-21 17-38 38-38h119c21 0 38 17 38 38v199c0 12-10 22-22 22H368c-12 0-22-10-22-22V395Z" fill="#E9D1AD"/>
+    <path d="M367 422h153v153H367z" fill="#F5EBDD"/>
+    <path d="M389 456c16-34 83-34 109 0v67H389v-67Z" fill="#8A5E48"/>
+    <path d="M400 448c10-21 61-28 85 0" stroke="#B48764" stroke-width="12" stroke-linecap="round"/>
+    <path d="M367 585h153v9H367z" fill="#BEA17E"/>
+    <text x="746" y="338" fill="#768078" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">OBJECTS FOR SLOW LIVING</text>
+    <text x="746" y="406" fill="#1D342C" font-family="Arial,sans-serif" font-size="40" font-weight="700">A better kind</text>
+    <text x="746" y="454" fill="#1D342C" font-family="Arial,sans-serif" font-size="40" font-weight="700">of everyday.</text>
+    <text x="746" y="505" fill="#748078" font-family="Arial,sans-serif" font-size="17">Thoughtful objects, made to be kept.</text>
+    <rect x="746" y="550" width="162" height="48" rx="24" fill="#263D32"/>
+    <text x="777" y="580" fill="#FFF" font-family="Arial,sans-serif" font-size="15" font-weight="600">Explore collection</text>
+    <rect x="746" y="643" width="122" height="8" rx="4" fill="#DFE4DA"/><rect x="746" y="663" width="190" height="8" rx="4" fill="#E9EAE2"/>
+  </g>
+  <text x="1180" y="820" fill="#647266" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">STOREFRONT / 01</text>
+</svg>

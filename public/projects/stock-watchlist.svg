@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1440" y2="920" gradientUnits="userSpaceOnUse"><stop stop-color="#DBE9E3"/><stop offset="1" stop-color="#E1E3F3"/></linearGradient>
+    <linearGradient id="fill" x1="830" y1="350" x2="830" y2="540" gradientUnits="userSpaceOnUse"><stop stop-color="#9D91F7"/><stop offset="1" stop-color="#9D91F7" stop-opacity="0"/></linearGradient>
+    <filter id="shadow" x="112" y="102" width="1216" height="770" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feDropShadow dx="0" dy="22" stdDeviation="30" flood-color="#16272C" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="1440" height="920" fill="url(#bg)"/>
+  <circle cx="221" cy="752" r="180" fill="#F6F5EE" fill-opacity=".65"/>
+  <g filter="url(#shadow)">
+    <rect x="142" y="135" width="1156" height="650" rx="22" fill="#10171C"/>
+    <rect x="142" y="135" width="208" height="650" rx="22" fill="#131C22"/>
+    <path d="M328 135h22v650h-22z" fill="#131C22"/>
+    <text x="180" y="190" fill="#F0F3EF" font-family="Arial,sans-serif" font-size="17" font-weight="700">marketdesk</text>
+    <text x="181" y="260" fill="#8C9B9D" font-family="Arial,sans-serif" font-size="13">Screener</text>
+    <rect x="165" y="285" width="156" height="42" rx="10" fill="#26353A"/>
+    <circle cx="187" cy="306" r="5" fill="#C5F06A"/>
+    <text x="202" y="311" fill="#F0F3EF" font-family="Arial,sans-serif" font-size="13">Watchlist</text>
+    <text x="202" y="366" fill="#8C9B9D" font-family="Arial,sans-serif" font-size="13">Discover</text>
+    <text x="202" y="417" fill="#8C9B9D" font-family="Arial,sans-serif" font-size="13">Saved views</text>
+    <text x="388" y="189" fill="#8D9A9D" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">YOUR WORKSPACE</text>
+    <text x="388" y="236" fill="#F0F3EF" font-family="Arial,sans-serif" font-size="28" font-weight="700">Watchlist</text>
+    <text x="388" y="266" fill="#8D9A9D" font-family="Arial,sans-serif" font-size="13">A considered view of the companies you follow.</text>
+    <rect x="1095" y="182" width="160" height="40" rx="20" fill="#26353A" stroke="#425258"/>
+    <text x="1124" y="207" fill="#DCE5E1" font-family="Arial,sans-serif" font-size="12">Edit watchlist</text>
+    <rect x="388" y="305" width="845" height="235" rx="14" fill="#172228" stroke="#29373C"/>
+    <text x="414" y="340" fill="#ECF0ED" font-family="Arial,sans-serif" font-size="14" font-weight="700">Market context</text>
+    <text x="414" y="362" fill="#829194" font-family="Arial,sans-serif" font-size="11">Illustrative chart · no live values</text>
+    <path d="M416 489h793M416 451h793M416 413h793M416 375h793" stroke="#29373C"/>
+    <path d="m435 476 72-28 62 8 74-46 64 18 72-60 61 19 70-41 64 14 74-32 75 28" stroke="#9D91F7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m435 489 72-29 62 10 74-39 64 20 72-53 61 20 70-33 64 18 74-28 75 24v54H435v36Z" fill="url(#fill)" fill-opacity=".17"/>
+    <rect x="388" y="562" width="845" height="184" rx="14" fill="#172228" stroke="#29373C"/>
+    <text x="414" y="596" fill="#ECF0ED" font-family="Arial,sans-serif" font-size="14" font-weight="700">Companies</text>
+    <text x="414" y="627" fill="#829194" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">NAME</text>
+    <text x="738" y="627" fill="#829194" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">SECTOR</text>
+    <text x="924" y="627" fill="#829194" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">REGION</text>
+    <text x="1090" y="627" fill="#829194" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">NOTES</text>
+    <path d="M414 641h792M414 682h792M414 723h792" stroke="#29373C"/>
+    <circle cx="428" cy="662" r="7" fill="#C5F06A"/>
+    <text x="447" y="667" fill="#E5EBE8" font-family="Arial,sans-serif" font-size="12">Company A</text>
+    <text x="738" y="667" fill="#B3BDBD" font-family="Arial,sans-serif" font-size="12">Technology</text>
+    <text x="924" y="667" fill="#B3BDBD" font-family="Arial,sans-serif" font-size="12">United States</text>
+    <text x="1090" y="667" fill="#9D91F7" font-family="Arial,sans-serif" font-size="12">Add note +</text>
+    <circle cx="428" cy="703" r="7" fill="#9D91F7"/>
+    <text x="447" y="708" fill="#E5EBE8" font-family="Arial,sans-serif" font-size="12">Company B</text>
+    <text x="738" y="708" fill="#B3BDBD" font-family="Arial,sans-serif" font-size="12">Healthcare</text>
+    <text x="924" y="708" fill="#B3BDBD" font-family="Arial,sans-serif" font-size="12">Global</text>
+    <text x="1090" y="708" fill="#9D91F7" font-family="Arial,sans-serif" font-size="12">Add note +</text>
+  </g>
+  <text x="1137" y="830" fill="#56686A" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">WATCHLIST / 02</text>
+</svg>
